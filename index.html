@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Mim ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      background: #fff7f7;
+      padding: 28px 22px;
+      border-radius: 18px;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+    h1 {
+      color: #6b2d2d;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #5a3a3a;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    .question {
+      margin-top: 20px;
+      font-size: 26px;
+      font-weight: bold;
+      color: #6b2d2d;
+    }
+    .buttons {
+      margin-top: 25px;
+    }
+    button {
+      border: none;
+      padding: 12px 26px;
+      margin: 8px;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #ff5c7a;
+      color: white;
+    }
+    .no {
+      background: #e0e0e0;
+      color: #333;
+    }
+    .signature {
+      margin-top: 25px;
+      font-style: italic;
+      color: #6b2d2d;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>  <div class="card" id="card">
+    <h1>Zannatul Tabassum Mim 💕</h1>
+    <p>
+      From the little moments to the quiet support, you mean more to me than words usually allow.
+      So today, I want to ask you something simple… and from the heart.
+    </p><div class="question">Will you be my Valentine?</div>
+
+<div class="buttons">
+  <button class="yes" onclick="sayYes()">Yes</button>
+  <button class="no" onclick="sayNo()">No</button>
+</div>
+
+<div class="signature">— M. M.</div>
+
+  </div>  <div class="card hidden" id="yesCard">
+    <h1>💖 You made my heart smile 💖</h1>
+    <p>
+      Thank you for choosing me. I promise to be gentle with your heart, patient with your worries,
+      and present in every little moment we share.
+      This isn’t just about today — it’s about all the days I hope to spend making you feel valued,
+      supported, and deeply cared for.
+    </p>
+    <p style="margin-top:15px;">Happy Valentine’s Day, Mim 🌹</p>
+    <div class="signature">— Yours, M. M.</div>
+  </div>  <script>
+    function sayNo() {
+      alert("\"No\" isn’t allowed 😌\nGo back and click Yes 💖");
+    }
+
+    function sayYes() {
+      document.getElementById('card').classList.add('hidden');
+      document.getElementById('yesCard').classList.remove('hidden');
+    }
+  </script></body>
+</html>
